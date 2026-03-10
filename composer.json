@@ -1,0 +1,39 @@
+{
+    "name": "psc-acme/encoder-billing",
+    "description": "Package encoder-billing for psc-acme organization",
+    "type": "project",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Philipp Scheit",
+            "email": "p.scheit@packagist.com"
+        }
+    ],
+    "autoload": {
+        "psr-4": {
+            "PscAcme\\EncoderBilling\\": "src/"
+        }
+    },
+    "require": {
+        "php": ">=8.3",
+        "symfony/cache": "^7.0",
+        "symfony/mailer": "^7.0",
+        "symfony/event-dispatcher": "^7.0",
+        "brick/math": "^0.12",
+        "psc-acme/monitor-billing": "^1.0"
+    },
+    "require-dev": {
+        "vimeo/psalm": "^5.0"
+    },
+    "minimum-stability": "stable",
+    "config": {
+        "secure-http": false
+    },
+    "repositories": {
+        "private-packagist": {
+            "type": "composer",
+            "url": "http://repo.packagist.com.lo/psc-acme/"
+        },
+        "packagist.org": false
+    }
+}
